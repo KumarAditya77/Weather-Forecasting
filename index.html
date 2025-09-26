@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast - Your Personal Weather Companion</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="floating-element">☁️</div>
+        <div class="floating-element">⛅</div>
+        <div class="floating-element">🌤️</div>
+        <div class="floating-element">☀️</div>
+        <div class="floating-element">🌧️</div>
+        <div class="floating-element">❄️</div>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <div class="header-content">
+                <h1><i class="fas fa-cloud-sun"></i> Weather Forecast</h1>
+                <p>Your Personal Weather Companion</p>
+                <div class="current-time" id="current-time"></div>
+            </div>
+        </div>
+        
+        <div class="search-section">
+            <div class="search-container">
+                <div class="search-input-wrapper">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="city-input" placeholder="Enter city name..." autocomplete="off">
+                </div>
+                <button id="search-btn" class="btn-primary">
+                    <i class="fas fa-search"></i>
+                    <span>Search</span>
+                </button>
+                <button id="location-btn" class="btn-secondary" title="Get weather for your current location">
+                    <i class="fas fa-location-dot"></i>
+                </button>
+                <button id="forecast-btn" class="btn-accent" title="View 30-day weather forecast">
+                    <i class="fas fa-calendar-days"></i>
+                </button>
+            </div>
+            
+            <div class="quick-locations">
+                <button class="quick-location-btn" data-city="New York">New York</button>
+                <button class="quick-location-btn" data-city="London">London</button>
+                <button class="quick-location-btn" data-city="Tokyo">Tokyo</button>
+                <button class="quick-location-btn" data-city="Paris">Paris</button>
+            </div>
+        </div>
+        
+        <div class="weather-card" id="weather-info">
+            <div class="loading">
+                <div class="loading-spinner"></div>
+                <p>Getting your location weather...</p>
+            </div>
+        </div>
+        
+        <div class="features-section">
+            <h3>Weather Features</h3>
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">🌡️</div>
+                    <div class="feature-content">
+                        <h4>Temperature</h4>
+                        <p>Real-time temp data</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">💧</div>
+                    <div class="feature-content">
+                        <h4>Humidity</h4>
+                        <p>Moisture levels</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">💨</div>
+                    <div class="feature-content">
+                        <h4>Wind Speed</h4>
+                        <p>Air movement</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🌍</div>
+                    <div class="feature-content">
+                        <h4>Location</h4>
+                        <p>Global coverage</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="weather-tips">
+            <h3><i class="fas fa-lightbulb"></i> Weather Tips</h3>
+            <div class="tips-container">
+                <div class="tip">
+                    <i class="fas fa-umbrella"></i>
+                    <p>Check forecast before outdoor activities</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-sun"></i>
+                    <p>Apply sunscreen on UV index days</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-wind"></i>
+                    <p>Secure loose items on windy days</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="forecast-container" class="forecast-container" style="display: none;"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
